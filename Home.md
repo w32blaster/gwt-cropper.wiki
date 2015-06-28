@@ -1,4 +1,4 @@
-<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-cropper.png' alt='GWT Cropper logo' title='GWT Cropper logo' width='280' height='105' />
+<img src='https://github.com/w32blaster/gwt-cropper/wiki/gwt-cropper.png' alt='GWT Cropper logo' title='GWT Cropper logo' width='280' height='105' />
 
 **GWT Cropper** is a widget for [Google Web Toolkit](http://www.gwtproject.org/), that allows you to select an area of a picture and get the coordinates of this selection. It is useful, if you want to crop a picture on the server side.
 
@@ -7,7 +7,7 @@ Try the working demo:
   * Simple cropper: [demo](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application.html)
   * Cropper with preview: [demo](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application2.html)
 
-<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-cropper-1.jpg' alt='Gwt Cropper plugin to crop an image' width='669' height='530' />
+<img src='https://github.com/w32blaster/gwt-cropper/wiki/gwt-cropper-1.jpg' alt='Gwt Cropper plugin to crop an image' width='669' height='530' />
 
 # Get started #
 
@@ -61,7 +61,7 @@ xmlns:my="urn:import:com.google.code.gwt.crop.client">
 # Tablets #
 **GWT Cropper** supports tablets since v.0.4.0. Tested on the IPad (2, 3, 4, mini), several Android devices and since v.0.4.1 the widget supports also Win8 tablets (including Microsoft Surface).
 
-<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-cropper-magnifier.jpg' alt='Gwt Cropper plugin to crop an image, works also on tablets' width='650' height='480' />
+<img src='https://github.com/w32blaster/gwt-cropper/wiki/gwt-cropper-magnifier.jpg' alt='Gwt Cropper plugin to crop an image, works also on tablets' width='650' height='480' />
 
 # Documentation #
 The documentation is pretty short, but in any case, please, refer to [Wiki-page](http://code.google.com/p/gwt-cropper/wiki/Usage) or [JavaDoc](http://wiki.gwt-cropper.googlecode.com/hg/apidocs/index.html) for details.

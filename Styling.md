@@ -6,7 +6,7 @@ In this article I will show you how to create your own styles for the selection 
 
 **Since version 0.4.5!**
 
-<img height='492' width='575' title='Memphis May Fire in GWT-Cropper' src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/custom_styles.jpeg' />
+<img height='492' width='575' title='Memphis May Fire in GWT-Cropper' src='https://github.com/w32blaster/gwt-cropper/wiki/custom_styles.jpeg' />
 
 By default GWT-Cropper uses three different styles:
   * [GWTCropper.css](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/GWTCropper.css) as default for desktop computers
@@ -34,7 +34,7 @@ In my example I've changed the selection colour, handles size and borders.
 ## Hint: use patterns encoded in base64 scheme ##
 Do not forget, that you can set the background image using encoded binary image data in base64. Try [Patternify](http://www.patternify.com/) for that.
 
-<img height='429' width='553' title='Bring Me The Horizon in the GWT-Cropper' src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/custom_styles2.jpeg' />
+<img height='429' width='553' title='Bring Me The Horizon in the GWT-Cropper' src='https://github.com/w32blaster/gwt-cropper/wiki/custom_styles2.jpeg' />
 
 In this short example I used this CSS-class:
 ```

@@ -8,7 +8,7 @@ In this chapter we are going to collect all common issues and problems and all t
 
 It usually looks like this:
 
-<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-moving-background.jpg' alt='Drag the whole application instead of only selection' width='650' height='433' />
+<img src='https://github.com/w32blaster/gwt-cropper/wiki/gwt-moving-background.jpg' alt='Drag the whole application instead of only selection' width='650' height='433' />
 
 You can see, how I move the selection up, but the white background is moving instead. We even can see the native browser's grey background at the bottom.
 
@@ -35,11 +35,11 @@ You also could improve this function, if it conflicts with native scrolling area
 
 Let's consider a simple example. Say, you need to implement three different widgets for PC, tablets and mobile devices. And you want to generate different sources for that using [deferred binding](https://developers.google.com/web-toolkit/doc/latest/DevGuideCodingBasicsDeferred).
 
-<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/screenshot-desktop.jpeg' alt='Screenshot of the browser on PC' title='Screenshot of the browser on the PC showing the widget from this tutorial' width='593' height='311' />
+<img src='https://github.com/w32blaster/gwt-cropper/wiki/screenshot-desktop.jpeg' alt='Screenshot of the browser on PC' title='Screenshot of the browser on the PC showing the widget from this tutorial' width='593' height='311' />
 
-<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/screenshot-nokia-n9.jpg' alt='Screenshot of the Nokia N9' title='Screeshot of smartphone (Nokia N9) demonstrating the widget from this tutorial.' width='302' height='271' />
+<img src='https://github.com/w32blaster/gwt-cropper/wiki/screenshot-nokia-n9.jpg' alt='Screenshot of the Nokia N9' title='Screeshot of smartphone (Nokia N9) demonstrating the widget from this tutorial.' width='302' height='271' />
 
-<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/screenshot-ipad.jpg' alt='Screenshot of the iPad' title='Screeshot of the tablet iPad demonstrating the widget from this tutorial.' width='500' height='308' />
+<img src='https://github.com/w32blaster/gwt-cropper/wiki/screenshot-ipad.jpg' alt='Screenshot of the iPad' title='Screeshot of the tablet iPad demonstrating the widget from this tutorial.' width='500' height='308' />
 
 
 Then you should create these three widgets (basic for desktops and two others expanding it).
