@@ -99,7 +99,8 @@ Since _v.0.5.2_ you can use also [Constrained Cropper Preview](https://github.co
  Usage example: 
 
 ```
-final IGWTCropperPreview previewWidget = new GWTConstrainedCropperPreview(100, 100);
+final IGWTCropperPreview previewWidget
+         = new GWTConstrainedCropperPreview(100, 100);
 
 ```
 
