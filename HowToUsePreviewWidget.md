@@ -15,13 +15,13 @@ During initializing you must specify two arguments: a side of the widget that yo
 
 Let's take an example to make it more understandable. Let's say you have a cropper with free-shaped selection and next to it you placed a preview widget. It is wise to make a constant width for this widget to save the layout of your page. When an user changes the selection, the preview widget will automatically adjust its height to save the correct proportion
 
-<img src='http://wiki.gwt-cropper.googlecode.com/hg/apidocs/com/google/code/gwt/crop/client/doc-files/preview-fixed-width.jpg' />
+<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/preview-fixed-width.jpg' />
 
 _Pic.1 If you specify the WIDTH to preview widget, then it will adjust its height according the selection proportion_
 
 On the contrary, if you placed a preview in a vertical panel it is wise to make a constant height to save the page layout. The widget will work in the same way, but adjusting its width:
 
-<img src='http://wiki.gwt-cropper.googlecode.com/hg/apidocs/com/google/code/gwt/crop/client/doc-files/preview-fixed-height.jpg' />
+<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/preview-fixed-height.jpg' />
 
 _Pic.2 If you specify the HEIGHT to preview widget, then it will adjust its width according the selection proportion_
 

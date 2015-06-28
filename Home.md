@@ -1,4 +1,4 @@
-<img src='http://wiki.gwt-cropper.googlecode.com/hg/gwt-cropper.png' alt='GWT Cropper logo' title='GWT Cropper logo' width='280' height='105' />
+<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-cropper.png' alt='GWT Cropper logo' title='GWT Cropper logo' width='280' height='105' />
 
 **GWT Cropper** is a widget for [Google Web Toolkit](http://www.gwtproject.org/), that allows you to select an area of a picture and get the coordinates of this selection. It is useful, if you want to crop a picture on the server side.
 
@@ -7,7 +7,7 @@ Try the working demo:
   * Simple cropper: [demo](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application.html)
   * Cropper with preview: [demo](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application2.html)
 
-<img src='http://wiki.gwt-cropper.googlecode.com/hg/gwt-cropper-1.jpg' alt='Gwt Cropper plugin to crop an image' width='669' height='530' />
+<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-cropper-1.jpg' alt='Gwt Cropper plugin to crop an image' width='669' height='530' />
 
 # Get started #
 
@@ -61,7 +61,7 @@ xmlns:my="urn:import:com.google.code.gwt.crop.client">
 # Tablets #
 **GWT Cropper** supports tablets since v.0.4.0. Tested on the IPad (2, 3, 4, mini), several Android devices and since v.0.4.1 the widget supports also Win8 tablets (including Microsoft Surface).
 
-<img src='http://wiki.gwt-cropper.googlecode.com/hg/gwt-cropper-magnifier.jpg' alt='Gwt Cropper plugin to crop an image, works also on tablets' width='650' height='480' />
+<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-cropper-magnifier.jpg' alt='Gwt Cropper plugin to crop an image, works also on tablets' width='650' height='480' />
 
 # Documentation #
 The documentation is pretty short, but in any case, please, refer to [Wiki-page](http://code.google.com/p/gwt-cropper/wiki/Usage) or [JavaDoc](http://wiki.gwt-cropper.googlecode.com/hg/apidocs/index.html) for details.
@@ -69,6 +69,8 @@ The documentation is pretty short, but in any case, please, refer to [Wiki-page]
 Take a look at the [Tips & tricks page](TipsAndTricks.md) to see the most common issues.
 
 # Changelog #
+
+  * *0.5.2* New [Constrained Cropper Preview](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/GWTConstrainedCropperPreview.java) widget [was added](https://github.com/w32blaster/gwt-cropper/pull/22). Thanks to @thoepfner 
   * **0.5.1** The harvesting of the selection position [is calibrated](http://code.google.com/p/gwt-cropper/issues/detail?id=18).
   * **0.5.0** The new [Preview widget](http://wiki.gwt-cropper.googlecode.com/hg/apidocs/com/google/code/gwt/crop/client/GWTCropperPreview.html) is added ([issue16](http://code.google.com/p/gwt-cropper/issues/detail?id=16)). Now you can declare GWT Cropper in ui.xml files with UiBuilder ([issue17](http://code.google.com/p/gwt-cropper/issues/detail?id=17)). Created new Wiki page [How to use Preview widget](HowToUsePreviewWidget.md).
   * **0.4.6** The cropper is adjusted for using with [GWT-Bootstrap](http://gwtbootstrap.github.io) project ([issue14](http://code.google.com/p/gwt-cropper/issues/detail?id=14)); bug fixes ([issue11](http://code.google.com/p/gwt-cropper/issues/detail?id=11), [issue12](http://code.google.com/p/gwt-cropper/issues/detail?id=12))
@@ -80,5 +82,5 @@ Take a look at the [Tips & tricks page](TipsAndTricks.md) to see the most common
   * **0.3.5:** Fixed bug with "sticky" edges
 
 # Contribution #
-Dear colleagues, **GWT Cropper** is an open source project, so any contribution is highly appreciated. If you wish to send me any bugfix, improvement or new feature, please create a new issue in the [Issue Tracker](https://code.google.com/p/gwt-cropper/issues) and attach a [patch file](https://www.google.co.uk/search?q=hg+patch) with your changeset.
+Dear colleagues, **GWT Cropper** is an open source project, so any contribution is highly appreciated. If you wish to send me any bugfix, improvement or new feature, please create a new issue in the [Issue Tracker](https://github.com/w32blaster/gwt-cropper/issues) or send me the pull request.
 Thanks!

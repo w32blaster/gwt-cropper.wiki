@@ -55,7 +55,7 @@ When you are done, you can retrieve the result coordinates of the selection. Let
 
 To understand the public API methods, please refer to the diagram below:
 
-<img src='http://wiki.gwt-cropper.googlecode.com/hg/gwt-cropper-diagramm.gif' alt='GWT Cropper diagram how (gwt, crop, image)' width='827' height='487' />
+<img src='http://raw.githubusercontent.com/wiki/w32blaster/gwt-cropper/gwt-cropper-diagramm.gif' alt='GWT Cropper diagram how (gwt, crop, image)' width='827' height='487' />
 
 _(since v. 0.5.1 aforementioned methods [were calibrated](http://code.google.com/p/gwt-cropper/issues/detail?id=18))_
 All these dimensions are retrieved **excluding** the selection border. Thus, if the selected area dimensions is 200x300, that means **without selection** itself. And the X,Y coordinates means _the most top-left pixel within the selection_.
