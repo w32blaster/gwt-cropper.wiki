@@ -1,5 +1,5 @@
 # Introduction #
-In the version 0.5.0 the **GWT Cropper** got a new class called _GWTCropperPreview.java_, that allows to show in real time only a selected area in separate panel (i.e. "preview"). It is pretty easy to use it. Here are two steps to set it up.
+In the version 0.5.0 the **GWT Cropper** got a new class called _GWTCropperPreview.java_, that allows to show in real time only a selected area in separate panel (i.e. "preview"). Since version _0.5.2_ the [Constrained Cropper Preview](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/GWTConstrainedCropperPreview.java) is also available. It is pretty easy to use it. Here are two steps to set it up.
 
 ## Demo ##
 Take a look at this widget [in action](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application2.html)
@@ -92,3 +92,19 @@ Note, that both _dimension_ and _value_ parameters are mandatory. Then, in your 
     //somewhere, for example, in a constructor...
     this.cropper.registerPreviewWidget(this.cropperPreview);
 ```
+
+## Constrained Cropper Preview
+Since _v.0.5.2_ you can use also [Constrained Cropper Preview](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/GWTConstrainedCropperPreview.java) widget. It allows you to preview the selected area in a panel whose size won't exceed the given dimensions.
+
+ Usage example: 
+
+```
+final IGWTCropperPreview previewWidget = new GWTConstrainedCropperPreview(100, 100);
+
+```
+
+constructs a preview, that will scale both horizontally and vertically, but never exceed 100px in either dimension.
+
+   * For a square selection, both width and height are 100px.
+   * For a landscape selection, the width is 100px and height is less than 100px.
+   * For a portrait selection, the height is 100px and width is less than 100px.
