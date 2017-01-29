@@ -57,10 +57,10 @@ To understand the public API methods, please refer to the diagram below:
 
 <img src='https://github.com/w32blaster/gwt-cropper/wiki/gwt-cropper-diagramm.gif' alt='GWT Cropper diagram how (gwt, crop, image)' width='827' height='487' />
 
-_(since v. 0.5.1 aforementioned methods [were calibrated](http://code.google.com/p/gwt-cropper/issues/detail?id=18))_
+_(since v. 0.5.1 aforementioned methods [were calibrated](https://github.com/w32blaster/gwt-cropper/issues/18))_
 All these dimensions are retrieved **excluding** the selection border. Thus, if the selected area dimensions is 200x300, that means **without selection** itself. And the X,Y coordinates means _the most top-left pixel within the selection_.
 
-_Take a look at the [DEMO](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application.html)_
+_Take a look at the [DEMO](http://gwt-cropper.co.uk/demo/Application.html)_
 
 # Licence #
 The **GWT Cropper** is distributed under [Apache Licence 2.0](http://www.apache.org/licenses/LICENSE-2.0).
