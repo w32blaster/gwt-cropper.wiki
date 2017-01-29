@@ -9,9 +9,9 @@ In this article I will show you how to create your own styles for the selection 
 <img height='492' width='575' title='Memphis May Fire in GWT-Cropper' src='https://github.com/w32blaster/gwt-cropper/wiki/custom_styles.jpeg' />
 
 By default GWT-Cropper uses three different styles:
-  * [GWTCropper.css](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/GWTCropper.css) as default for desktop computers
-  * [GWTCropperTablet.css](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/GWTCropperTablet.css) for tablets
-  * [GWTCropperIE.css](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/GWTCropperIE.css) for Internet Explorer (9 and lower)
+  * [GWTCropper.css](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/GWTCropper.css) as default for desktop computers
+  * [GWTCropperTablet.css](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/GWTCropperTablet.css) for tablets
+  * [GWTCropperIE.css](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/GWTCropperIE.css) for Internet Explorer (9 and lower)
 You could overwrite all of them or only some files
 
 # 1. Create CSS file #
@@ -19,10 +19,10 @@ In this tutorial we are going to overwrite all the styles with only one CSS file
 
 Create a **.css** file in your package. This file should be accessible in the classpath. In my case it is `MyCustomStyle.css`.
 
-Put the content into it. Copy the whole content from the [original GWTCropper.css file](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/GWTCropper.css) and paste it to your just created new file. Then adjust styles that you wish to modify.
+Put the content into it. Copy the whole content from the [original GWTCropper.css file](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/GWTCropper.css) and paste it to your just created new file. Then adjust styles that you wish to modify.
 
 Please remember,
-  * **Do not change the style class names!** This file **must** represent the source of the [CropperStyleResource](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/CropperStyleResource.java). So if you changed any style name, you would not be able to build your project.
+  * **Do not change the style class names!** This file **must** represent the source of the [CropperStyleResource](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/CropperStyleResource.java). So if you changed any style name, you would not be able to build your project.
   * Please pay attention to the handle size definition:
 ```
 @def handleSize 10px; 
@@ -46,7 +46,7 @@ In this short example I used this CSS-class:
 Looks great, right? :)
 
 # 2. Create initializer of your style #
-Create new class implementing [com.google.code.gwt.crop.client.ICropperStyleSource](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/ICropperStyleSource.java) interface. In my case its name is `MyCustomStyle.java`. Put this code into it:
+Create new class implementing [com.google.code.gwt.crop.client.ICropperStyleSource](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/ICropperStyleSource.java) interface. In my case its name is `MyCustomStyle.java`. Put this code into it:
 
 ```
 package com.google.code.gwt.cropper.demo.client;
@@ -78,10 +78,10 @@ public class MyCustomStyle implements ICropperStyleSource {
 
 Do not forget to provide correct name of your CSS file in `@Source` annotation!
 
-If you want to rewrite all three default CSS files, then you should create three different [com.google.code.gwt.crop.client.ICropperStyleSource](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/client/ICropperStyleSource.java) implementations, like in example above.
+If you want to rewrite all three default CSS files, then you should create three different [com.google.code.gwt.crop.client.ICropperStyleSource](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/client/ICropperStyleSource.java) implementations, like in example above.
 
 # 3. Declare it in your .gwt.xml file #
-Check the original file [GWTCropper.gwt.xml](http://code.google.com/p/gwt-cropper/source/browse/src/main/java/com/google/code/gwt/crop/GWTCropper.gwt.xml) and pay your attention at the `<replace-with>` section. Decide what you are going to override in your project and put according lines to your **.gwt.xml** file.
+Check the original file [GWTCropper.gwt.xml](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/GWTCropper.gwt.xml) and pay your attention at the `<replace-with>` section. Decide what you are going to override in your project and put according lines to your **.gwt.xml** file.
 
 For example, in this example I wish to replace all the styles with one new CSS file:
 ```
