@@ -33,7 +33,7 @@ You also could improve this function, if it conflicts with native scrolling area
 # Detect tablet/mobile device in compile time #
 **GWT Cropper** uses module [FormFactor](https://github.com/w32blaster/gwt-cropper/blob/master/src/main/java/com/google/code/gwt/crop/FormFactor.gwt.xml) to detect tablets. Do you want to re-use it in your code? No problem, this module will be available for you, while you use GWT Cropper.
 
-Let's consider a simple example. Say, you need to implement three different widgets for PC, tablets and mobile devices. And you want to generate different sources for that using [deferred binding](https://developers.google.com/web-toolkit/doc/latest/DevGuideCodingBasicsDeferred).
+Let's consider a simple example. Say, you need to implement three different widgets for PC, tablets and mobile devices. And you want to generate different sources for that using [deferred binding](http://www.gwtproject.org/doc/latest/DevGuideCodingBasicsDeferred.html).
 
 <img src='https://github.com/w32blaster/gwt-cropper/wiki/screenshot-desktop.jpeg' alt='Screenshot of the browser on PC' title='Screenshot of the browser on the PC showing the widget from this tutorial' width='593' height='311' />
 
