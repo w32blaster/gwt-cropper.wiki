@@ -4,8 +4,8 @@
 
 # Demo #
 Try the working demo:
-  * Simple cropper: [demo](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application.html)
-  * Cropper with preview: [demo](http://wiki.gwt-cropper.googlecode.com/hg/demo/Application2.html)
+  * Simple cropper: [demo](http://gwt-cropper.co.uk/demo/Application.html)
+  * Cropper with preview: [demo](http://gwt-cropper.co.uk/demo/Application2.html)
 
 <img src='https://github.com/w32blaster/gwt-cropper/wiki/gwt-cropper-1.jpg' alt='Gwt Cropper plugin to crop an image' width='669' height='530' />
 
@@ -25,7 +25,7 @@ If you use [Maven](http://maven.apache.org/), you can add this dependency to you
       </dependency>
 ```
 
-If you need JAR files, you can download them from the [GWT-Cropper Maven Repository](http://search.maven.org/#search|gav|1|g%3A%22com.googlecode.gwt-cropper%22%20AND%20a%3A%22gwt-crop%22|) page. Just select any link **jar**, **javadoc.jar** either **sources.jar** next to the each version to download an archive you need. Unfortunately, Google Code [no longer supports file uploading](http://code.google.com/p/support/wiki/DownloadsFAQ) to a page since 2014, and you have to download them directly from the Central Repository.
+If you need JAR files, you can download them from the [GWT-Cropper Maven Repository](http://search.maven.org/#search|gav|1|g%3A%22com.googlecode.gwt-cropper%22%20AND%20a%3A%22gwt-crop%22|) page. Just select any link **jar**, **javadoc.jar** either **sources.jar** next to the each version to download an archive you need.
 
 ## 2. Declare the plugin in your project ##
 Add this line to your **.gwt.xml** file:
@@ -39,7 +39,6 @@ Add this line to your **.gwt.xml** file:
 Add **GWT Cropper** to any panel in your code. Simple example (on Java):
 
 ```java
-
 
 final GWTCropper crop = new GWTCropper("url/to/your/uncropped/image.jpg");
 crop.setAspectRatio(1); // square selection (optional)
@@ -64,9 +63,9 @@ xmlns:my="urn:import:com.google.code.gwt.crop.client">
 <img src='https://github.com/w32blaster/gwt-cropper/wiki/gwt-cropper-magnifier.jpg' alt='Gwt Cropper plugin to crop an image, works also on tablets' width='650' height='480' />
 
 # Documentation #
-The documentation is pretty short, but in any case, please, refer to [Wiki-page](http://code.google.com/p/gwt-cropper/wiki/Usage) or [JavaDoc](http://wiki.gwt-cropper.googlecode.com/hg/apidocs/index.html) for details.
+The documentation is pretty short, but in any case, please, refer to [Wiki-page](https://github.com/w32blaster/gwt-cropper/wiki/Usage) or [JavaDoc](http://wiki.gwt-cropper.googlecode.com/hg/apidocs/index.html) for details.
 
-Take a look at the [Tips & tricks page](TipsAndTricks.md) to see the most common issues.
+Take a look at the [Tips & tricks page](https://github.com/w32blaster/gwt-cropper/wiki/TipsAndTricks) to see the most common issues.
 
 # Changelog #
 
